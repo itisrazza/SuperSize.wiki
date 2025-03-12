@@ -1,0 +1,1 @@
+This will contains guides and notes to keep in mind while working on SuperSize.

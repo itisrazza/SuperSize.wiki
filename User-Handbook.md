@@ -1,4 +1,5 @@
 * [Install SuperSize](install-supersize)
 * [Configure Keyboard Shortcut](configure-keyboard-shortcut)
 * [Configure Logic](configure-logic)
+  * [Python Scripting](python-scripting)
 * [Advanced Settings](advanced-settings)
